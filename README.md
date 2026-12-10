@@ -9,6 +9,8 @@ relates the algorithm to cognitive neuroscience (dopamine ≈ TD error, replay �
 
 ```
 cartpole_project/
+├── pyproject.toml         # Packaging config: `cartpole-dqn` wheel + `cartpole-dqn` CLI
+├── cartpole_dqn/          # Installable wrapper package (bundles the trained checkpoint)
 ├── dqn_cartpole.py        # Core module: ReplayBuffer, DQN (+Deep/Wide), train_batch (Bellman update),
 │                          #   train_episode, train_dqn, validate_agent, plots, save/load model,
 │                          #   hyperparameter_sweep(), compare_architectures(), run_main_experiment()
@@ -36,6 +38,25 @@ python -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 pip install notebook                 # or: pip install jupyterlab   (only to open the notebook in a browser)
+```
+
+## Install the packaged model (GitHub Release)
+
+Each release ships a Python wheel that bundles the trained checkpoint
+(`cartpole_dqn/models/cartpole_dqn.pth`), the implementation module and a CLI:
+
+```bash
+pip install https://github.com/abdalhmanalfoly/Deep-Q-Network-DQN-/releases/download/v1.0.0/cartpole_dqn-1.0.0-py3-none-any.whl
+cartpole-dqn --episodes 5            # greedy run of the bundled agent
+cartpole-dqn --gif agent.gif         # also record a GIF
+```
+
+Or from Python:
+
+```python
+from cartpole_dqn import load_bundled_model
+
+net, train_rewards, val_rewards = load_bundled_model()
 ```
 
 ## Run the Python module

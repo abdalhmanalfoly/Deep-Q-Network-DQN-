@@ -5,6 +5,11 @@ __pycache__/
 venv/
 env/
 
+# Packaging
+build/
+dist/
+*.egg-info/
+
 # Jupyter
 .ipynb_checkpoints/
 

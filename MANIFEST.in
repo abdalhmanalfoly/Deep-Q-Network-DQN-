@@ -1,0 +1,5 @@
+include README.md
+include CONTRIBUTORS.md
+include requirements.txt
+include pyproject.toml
+recursive-include cartpole_dqn/models *.pth

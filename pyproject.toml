@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cartpole-dqn"
+version = "1.0.0"
+description = "Deep Q-Network agent that solves Gymnasium CartPole-v1, with a bundled trained checkpoint."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "abdalrhman", email = "radea4082@gmail.com" },
+    { name = "medoeljoker1176-gif" },
+]
+keywords = ["reinforcement-learning", "dqn", "cartpole", "gymnasium", "pytorch"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "torch>=2.2,<3",
+    "gymnasium>=1.0,<2",
+    "numpy>=1.26,<3",
+]
+
+[project.optional-dependencies]
+plots = [
+    "matplotlib>=3.8,<4",
+    "pandas>=2.1,<4",
+    "imageio>=2.34,<3",
+]
+
+[project.scripts]
+cartpole-dqn = "cartpole_dqn.agent:main"
+
+[project.urls]
+Homepage = "https://github.com/abdalhmanalfoly/Deep-Q-Network-DQN-"
+Repository = "https://github.com/abdalhmanalfoly/Deep-Q-Network-DQN-"
+
+[tool.setuptools]
+py-modules = ["dqn_cartpole"]
+
+[tool.setuptools.packages.find]
+include = ["cartpole_dqn*"]
+
+[tool.setuptools.package-data]
+cartpole_dqn = ["models/*.pth"]
