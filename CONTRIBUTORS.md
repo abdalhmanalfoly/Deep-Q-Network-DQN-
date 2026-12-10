@@ -26,3 +26,4 @@ Both contributors collaborated on this project.
 - **Gemini (Google)** — development and documentation assistance.
 - **OpenAI Codex (OpenAI)** — development and documentation assistance.
 - **DeepSeek** — development and documentation assistance.
+- **GitHub** — version control and collaboration assistance.
