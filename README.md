@@ -46,7 +46,7 @@ Each release ships a Python wheel that bundles the trained checkpoint
 (`cartpole_dqn/models/cartpole_dqn.pth`), the implementation module and a CLI:
 
 ```bash
-pip install https://github.com/abdalhmanalfoly/Deep-Q-Network-DQN-/releases/download/v1.0.0/cartpole_dqn-1.0.0-py3-none-any.whl
+pip install https://github.com/abdalhmanalfoly/Deep-Q-Network-DQN-/releases/download/v1.0.1/cartpole_dqn-1.0.1-py3-none-any.whl
 cartpole-dqn --episodes 5            # greedy run of the bundled agent
 cartpole-dqn --gif agent.gif         # also record a GIF
 ```

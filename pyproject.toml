@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cartpole-dqn"
-version = "1.0.0"
+version = "1.0.1"
 description = "Deep Q-Network agent that solves Gymnasium CartPole-v1, with a bundled trained checkpoint."
 readme = "README.md"
 requires-python = ">=3.10"

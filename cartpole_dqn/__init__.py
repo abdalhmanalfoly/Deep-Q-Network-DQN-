@@ -10,7 +10,7 @@ module. This package adds:
 from importlib.resources import as_file, files
 from pathlib import Path
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 BUNDLED_MODEL_RESOURCE = ("models", "cartpole_dqn.pth")
 
