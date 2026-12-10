@@ -19,3 +19,10 @@ Both contributors collaborated on this project.
 - `figures/` — learning curves, policy, heatmaps, and agent GIF
 - `tests/` — unit tests
 - `Project_Report.docx` — project report
+
+## AI Assistance
+
+- **Claude (Anthropic)** — development and documentation assistance.
+- **Gemini (Google)** — development and documentation assistance.
+- **OpenAI Codex (OpenAI)** — development and documentation assistance.
+- **DeepSeek** — development and documentation assistance.
