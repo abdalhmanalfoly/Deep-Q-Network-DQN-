@@ -24,3 +24,4 @@ Both contributors collaborated on this project.
 
 - **Claude (Anthropic)** — development and documentation assistance.
 - **Gemini (Google)** — development and documentation assistance.
+- **OpenAI Codex (OpenAI)** — development and documentation assistance.
