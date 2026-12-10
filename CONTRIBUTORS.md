@@ -27,3 +27,4 @@ Both contributors collaborated on this project.
 - **OpenAI Codex (OpenAI)** — development and documentation assistance.
 - **DeepSeek** — development and documentation assistance.
 - **GitHub** — version control and collaboration assistance.
+- **GitHub Copilot** — development and documentation assistance.
