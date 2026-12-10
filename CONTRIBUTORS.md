@@ -23,3 +23,4 @@ Both contributors collaborated on this project.
 ## AI Assistance
 
 - **Claude (Anthropic)** — development and documentation assistance.
+- **Gemini (Google)** — development and documentation assistance.
