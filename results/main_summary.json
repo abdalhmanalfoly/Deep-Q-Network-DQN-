@@ -1,0 +1,11 @@
+{
+  "random_mean": 21.77,
+  "random_std": 11.04522973957536,
+  "random_max": 72.0,
+  "solved_episode": 85,
+  "final20_train": 154.75,
+  "final_eval_50": 317.36,
+  "best_val": 340.0,
+  "mean_abs_td_first30": 0.12582708806773996,
+  "mean_abs_td_last30": 0.06262516716331772
+}
