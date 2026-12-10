@@ -19,3 +19,7 @@ Both contributors collaborated on this project.
 - `figures/` — learning curves, policy, heatmaps, and agent GIF
 - `tests/` — unit tests
 - `Project_Report.docx` — project report
+
+## AI Assistance
+
+- **Claude (Anthropic)** — development and documentation assistance.
