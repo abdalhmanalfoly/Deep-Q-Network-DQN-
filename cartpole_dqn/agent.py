@@ -50,7 +50,6 @@ def main(argv=None):
         f"episodes={args.episodes} mean={np.mean(rewards):.1f} "
         f"min={np.min(rewards):.0f} max={np.max(rewards):.0f}"
     )
-    return rewards
 
 
 if __name__ == "__main__":
